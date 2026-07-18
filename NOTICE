@@ -1,0 +1,18 @@
+NOTICE — third-party assets
+===========================
+
+This repository is a GENERIC website template. It is not affiliated with,
+derived from, or endorsed by any real company, and it contains no real brand,
+company, or personal data. All names, logos, avatars, photos, copy, contact
+details, and other content are neutral PLACEHOLDERS meant to be replaced.
+
+- Bundled third-party libraries under css/ and js/ (Bootstrap, Swiper, GSAP,
+  and others) remain under their own respective licenses. Retain their notices
+  if you redistribute them.
+
+- Bundled icon and web fonts under fonts/ remain under their own respective
+  licenses.
+
+- The placeholder images shipped in this repo are simple generated graphics.
+  Replace them with your own licensed artwork and photography before using the
+  template on a live site.
