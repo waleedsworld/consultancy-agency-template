@@ -1,0 +1,1716 @@
+<!DOCTYPE html><html class="no-js" lang="en"><head>
+   <meta charset="utf-8">
+   <meta http-equiv="x-ua-compatible" content="ie=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="description" content="">
+
+   <!-- Site Title -->
+   <title>Northwind Consultants — Migration &amp; Education Consultancy Template</title>
+
+   <!-- Place favicon.ico in the root directory -->
+   <link rel="apple-touch-icon" href="/logo-mark.png">
+   <link rel="shortcut icon" type="image/x-icon" href="/logo-mark.png">
+
+   <!-- CSS here -->
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/font-awesome-pro.min.css">
+   <link rel="stylesheet" href="css/animate.css">
+   <link rel="stylesheet" href="css/solvior-icons.css">
+   <link rel="stylesheet" href="css/swiper.min.css">
+   <link rel="stylesheet" href="css/odometer-theme-default.css">
+   <link rel="stylesheet" href="css/nice-select.css">
+   <link rel="stylesheet" href="css/venobox.min.css">
+   <link rel="stylesheet" href="css/meanmenu.css">
+   <link rel="stylesheet" href="css/main.css">
+   <style>
+         .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px; /* Changed from right to left */
+            width: 60px;
+            height: 60px;
+            background-color: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+        }
+        
+        .whatsapp-icon {
+            width: 35px;
+            height: 35px;
+            color: white;
+        }
+        
+        /* Pulse animation */
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        /* Content for demo purposes */
+        .content {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .whatsapp-btn {
+                width: 50px;
+                height: 50px;
+                bottom: 15px;
+                left: 15px; /* Changed from right to left */
+            }
+            
+            .whatsapp-icon {
+                width: 30px;
+                height: 30px;
+            }
+        }
+    .line-red {
+        background-color: #D80000; 
+        width: 100%;
+        padding-top:2px;/* Red color as specified */
+        padding-bottom:2px; /* Blue color as specified */
+    }
+    
+    .line-blue {
+        background-color: #022279;
+        padding-top:2px;/* Red color as specified */
+        padding-bottom:2px; /* Blue color as specified */
+    }
+
+     .agent-container {
+            position: relative;
+            width: 100%;
+            height:100vh;
+        }
+        
+        .agent-wave-top, .agent-wave-bottom {
+            width: 100%;
+            height: 50px;
+            background-color: #022279;
+            position: absolute;
+            left: 0;
+            right: 0;
+        }
+        
+        .agent-wave-top {
+            top: 0;
+            border-radius: 0 0 50% 50% / 0 0 100% 100%;
+            transform: scaleX(1.5);
+        }
+        
+        .agent-wave-bottom {
+            bottom: 0;
+            border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+            transform: scaleX(1.5);
+        }
+        
+        .agent-content-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .agent-form-container {
+            background: linear-gradient(135deg, #022279 0%, #D80000 100%);
+            border-radius: 10px;
+            width: 100%;
+            max-width: 1000px;
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .agent-form-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255,255,255,0.1);
+            z-index: 0;
+        }
+        
+        .agent-form-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .agent-heading-primary {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .agent-heading-secondary {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        
+        .agent-partner-btn {
+            background-color: #022279;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .agent-partner-btn:hover {
+            background-color: #D80000;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        
+        .agent-color-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(2, 34, 121, 0.7) 0%, rgba(216, 0, 0, 0.7) 100%);
+            z-index: -1;
+        }
+        
+       
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .agent-heading-primary {
+                font-size: 1.8rem;
+            }
+            
+            .agent-heading-secondary {
+                font-size: 1.2rem;
+                margin-bottom: 30px;
+            }
+            
+            .agent-partner-btn {
+                padding: 12px 24px;
+                font-size: 1rem;
+            }
+            
+            .agent-form-container {
+                padding: 30px 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .agent-heading-primary {
+                font-size: 1.5rem;
+            }
+            
+            .agent-heading-secondary {
+                font-size: 1rem;
+                margin-bottom: 25px;
+            }
+            
+            .agent-partner-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+   </style>
+</head>
+
+<body>
+
+
+   <div class="mouseCursor cursor-outer"></div>
+   <div class="mouseCursor cursor-inner"><span><i class="tji-angle-left"></i>Drag<i class="tji-angle-right"></i></span></div>
+
+   <!-- Preloader Start -->
+	<div class="preloader">
+		<div class="loading-container">
+			<div class="loading"></div>
+			<div id="loading-icon"><img src="/logo-mark.png" alt="loader"></div>
+		</div>
+	</div>
+	<!-- Preloader End -->
+
+   <!-- start: Search Popup -->
+   <div class="search_popup">
+      <div class="search_close">
+         <button type="button" class="search_close_btn">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path d="M17 1L1 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+               <path d="M1 1L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+         </button>
+      </div>
+      <div class="container">
+         <div class="row">
+            <div class="col-xxl-12">
+               <div class="tj_search_wrapper">
+                  <div class="search_form">
+                     <form action="#">
+                        <div class="search_input">
+                           <h4 class="title">Search Blog, projects, Service or people.</h4>
+                           <div class="search-box">
+                              <input class="search-input-field" type="search" placeholder="Search here..." required="">
+                              <button type="submit">
+                                 <i class="tji-search"></i>
+                              </button>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="search-popup-overlay"></div>
+   <!-- end: Search Popup -->
+
+   <!-- start: Hamburger Menu -->
+   <div class="body-overlay"></div>
+   <div class="hamburger-area" data-lenis-prevent="">
+      <div class="hamburger_bg"></div>
+      <div class="hamburger_wrapper">
+         <div class="hamburger_top d-flex align-items-center justify-content-between">
+            <div class="hamburger_logo">
+               <a href="index.html" class="mobile_logo">
+                  <img src="/logo-primary.png" alt="Logo">
+               </a>
+            </div>
+            <div class="hamburger_close">
+               <button class="hamburger_close_btn hamburgerCloseBtn"><i class="fa-thin fa-times"></i></button>
+            </div>
+         </div>
+         <div class="hamburger_search">
+            <form method="get" action="#0">
+               <button type="submit"><i class="fal fa-search"></i></button>
+               <input type="search" autocomplete="off" name="s" value="" placeholder="Search here">
+            </form>
+         </div>
+
+         <div class="hamburger_menu">
+            <div class="mobile_menu"></div>
+         </div>
+
+         <div class="hamburger-infos">
+            <h4 class="hamburger-title">Contact info</h4>
+           <div class="contact-info">
+               <div class="contact_item">
+                  <span class="subtitle">Email</span>
+                  <div class="text"><a class="link" href="mailto:hello@example.com">hello@example.com</a></div>
+               </div>
+               <div class="contact_item">
+                  <span class="subtitle">Phone</span>
+                  <div class="text"><a class="link" href="tel:+15550100199">+1 (555) 010-0199
+                  </a></div>
+               </div>
+               <div class="contact_item">
+                  <span class="subtitle">Location</span>
+                  <div class="text">123 Example Street, Suite 100, Your City, ST 00000</div>
+               </div>
+           </div>
+         </div>
+         <div class="hamburger-socials">
+            <h4 class="hamburger-title">Follow us</h4>
+            <ul>
+               <li>
+                  <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+               </li>
+               <li>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+               </li>
+               <li>
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+               </li>
+               <li>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+               </li>
+            </ul>
+         </div>
+      </div>
+   </div>
+   <!-- end: Hamburger Menu -->
+
+   <!-- start: Header Area -->
+   <header class="tj-header-area header-1 header-absolute">
+      <div class="header-topbar">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="header-topbar_wrap">
+
+                     <div class="topbar_note">
+                        <i class="tji-check"></i> Trusted partner in business excellence 
+                        <a href="/contact/contact.html"><span>Join us now</span><i class="tji-angle-right"></i></a>
+                     </div>
+
+                     <div class="topbar_infos">
+                        <div class="info_item">
+                           <span><i class="tji-clock"></i></span>
+                           <span>Mon - Friday : 8:30 - 18:00</span>
+                        </div>
+                        <div class="info_item">
+                           <span><i class="tji-email"></i></span>
+                           <a href="mailto:hello@example.com">hello@example.com</a>
+                        </div>
+                        <div class="info_item">
+                           <select class="nice-select">
+                              <option value="1">English</option>
+                              <option value="2">Arabic</option>
+                              <option value="3">Spanish</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="header-bottom">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="header-wrapper">
+
+                     <!-- logo -->
+                     <div class="site-logo">
+                        <a class="logo" href="/index.html">
+                           <img src="/logo-primary.png" alt="logo">
+                        </a>
+                     </div>
+
+                     <!-- main navigation -->
+                     <div class="mainmenu d-lg-block d-none" id="main-menu">
+                        <ul>
+                           <li class="has-dropdown current-menu-ancestor">
+                              <a href="/index.html">Home</a>
+                           </li>
+                           <li class="has-dropdown">
+                              <a href="/services/services.html">Services</a>
+                           </li>
+                           <li><a href="/About/About.html">About us</a></li>
+                           <li><a href="/contact/contact.html">Contact</a></li>
+                           <li class="has-dropdown ">
+                              <a href="/blog/blog.html">Blog</a>
+                           </li>
+                        </ul>
+                     </div>
+
+                     <div class="header_right_info d-none d-md-inline-flex">
+                        <!-- search btn -->
+                        <button class="header_search d-none d-lg-inline-flex">
+                           Explore
+                           <i class="tji-search"></i>
+                        </button>
+
+                        <!-- button -->
+                        <a href="/contact/contact.html" class="tj-primary-btn header_btn">
+                           <div class="btn_inner">
+                              <div class="btn_icon">
+                                 <span>
+                                    <i class="tji-arrow-right"></i>
+                                    <i class="tji-arrow-right"></i>
+                                 </span>
+                              </div>
+                              <div class="btn_text">
+                                 <span>Book Now</span>
+                              </div>
+                           </div>
+                        </a>
+                     </div>
+
+                     <!-- menu bar -->
+                     <button class="menu_btn d-lg-none hamburgerBtn">
+                        Menu
+                        <i class="tji-cube"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+
+   <header class="tj-header-area header-1 header-duplicate header-sticky">
+      <div class="header-bottom">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="header-wrapper">
+
+                     <!-- logo -->
+                     <div class="site-logo">
+                        <a class="logo" href="/index.html">
+                           <img src="/logo-primary.png" alt="logo">
+                        </a>
+                     </div>
+
+                     <!-- main navigation -->
+                     <div class="mainmenu d-lg-block d-none">
+                        <ul>
+                           <li class="has-dropdown current-menu-ancestor">
+                              <a href="/index.html">Home</a>
+                           </li>
+                           <li class="has-dropdown">
+                              <a href="/services/services.html">Services</a>
+                           </li>
+                           <li><a href="/About/About.html">About us</a></li>
+                           <li class="has-dropdown ">
+                              <a href="/blog/blog.html">Blog</a>
+                           </li>
+                           <li><a href="/contact/contact.html">Contact</a></li>
+                        </ul>
+                     </div>
+
+                     <div class="header_right_info d-none d-md-inline-flex">
+                        <!-- search btn -->
+                        <button class="header_search d-none d-lg-inline-flex">
+                           Explore
+                           <i class="tji-search"></i>
+                        </button>
+
+                        <!-- button -->
+                        <a href="contact.html" class="tj-primary-btn header_btn">
+                           <div class="btn_inner">
+                              <div class="btn_icon">
+                                 <span>
+                                    <i class="tji-arrow-right"></i>
+                                    <i class="tji-arrow-right"></i>
+                                 </span>
+                              </div>
+                              <div class="btn_text">
+                                 <span>Get a quote</span>
+                              </div>
+                           </div>
+                        </a>
+                     </div>
+
+                     <!-- menu bar -->
+                     <button class="menu_btn d-lg-none hamburgerBtn">
+                        Menu
+                        <i class="tji-cube"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <!-- end: Header Area -->
+
+
+   <main id="primary" class="site-main">
+
+      <!-- start: Hero Section -->
+      <section class="tj-hero-section">
+         <div class="container">
+            <div class="row">
+               <div class="hero-wrapper">
+                  <div class="hero-content">
+                     <h1 class="hero-title text-anim">Trusted Education & Migration <span class="active-color"> Consultants</span></h1>
+                      <div class="desc wow fadeInUp" data-wow-delay="0.1s">
+                        <p>We are certified migration and student visa consultants dedicated to helping you study, work, or settle abroad with ease.</p>
+                     </div> 
+                     <div class="wow fadeInUp" data-wow-delay="0.3s">
+                        <a href="/contact/contact.html" class="tj-primary-btn hero-button">
+                           <div class="btn_inner">
+                              <div class="btn_icon">
+                                 <span>
+                                    <i class="tji-arrow-right"></i>
+                                    <i class="tji-arrow-right"></i>
+                                 </span>
+                              </div>
+                              <div class="btn_text">
+                                 <span>Free consultation</span>
+                              </div>
+                           </div>
+                        </a>
+                     </div>
+                     <div class="hero-shapes-1 move-anim">
+                        <img src="images/hero-1.png" alt="Shapes">
+                     </div>
+                     <div class="hero-shapes-2 zoominout">
+                        <img src="images/hero-3.png" alt="Shapes">
+                     </div>
+                  </div>
+                  <div class="hero-images-box">
+                     <div class="hero-images">
+                        <img src="/visa.jpg" alt="Images">
+                     </div>
+                     <div class="images-shapes move-anim-2">
+                        <img src="images/hero-2.png" alt="Shapes">
+                     </div>
+                      <div class="hero-circle">
+                        <div class="circle-wrap">
+                           <img class="rotate-image" src="/play-text-red.png" alt="image">
+                           <a class="circle video-popup" data-autoplay="true" data-vbtype="video" data-maxwidth="1200px" href="#">
+                              <i class="fa-sharp fa-solid fa-play"></i>
+                           </a>
+                        </div>
+                     </div> 
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="hero_scroll d-none d-lg-block">
+            <a class="down" href="#scroll-hero">
+               <span><i class="tji-arrow-bown"></i></span>Scroll
+            </a>
+         </div>
+      </section>
+      <!-- end: Hero Section -->
+
+      <!-- start: Feature Section -->
+      <section class="tj-feature-section section-space" id="scroll-hero">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading text-center">
+                     <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">Northwind Consultants</span>
+                     <h2 class="sec-title text-anim">Explore our core Services</h2>
+                     <div class="desc wow fadeInUp" data-wow-delay="0.3s">
+                        <p>Our mission is to guide students and migrants toward success with trusted visa and immigration solutions.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="row rg-30">
+               <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="feature-item wow fadeInUp" data-wow-delay="0.1s">
+                     <div class="feature-icon">
+                        <img src="images/quick.svg" alt="Icons">
+                     </div>
+                     <div class="feature-content">
+                        <h5 class="title"> Student Admission Services
+                        </h5>
+                        <div class="desc">
+                           <p>Getting a student visa is simple and hassle-free with our expert online guidance and support.   </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="feature-item wow fadeInUp" data-wow-delay="0.3s">
+                     <div class="feature-icon">
+                        <img src="images/expert.svg" alt="Icons">
+                     </div>
+                     <div class="feature-content">
+                        <h5 class="title"> Student Visa & Migration Consultancy
+                        </h5>
+                        <div class="desc">
+                           <p>Our certified education consultants help you choose the best course and institution for your future success.  </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="feature-item wow fadeInUp" data-wow-delay="0.5s">
+                     <div class="feature-icon">
+                        <img src="images/strategic.svg" alt="Icons">
+                     </div>
+                     <div class="feature-content">
+                        <h5 class="title">Skills Assessment & PR Pathway Services</h5>
+                        <div class="desc">
+                           <p>Explore top study abroad destinations and countries to kickstart your global education journey. </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="feature-item wow fadeInUp" data-wow-delay="0.7s">
+                     <div class="feature-icon">
+                        <img src="images/efficient.svg" alt="Icons">
+                     </div>
+                     <div class="feature-content">
+                        <h5 class="title">Post-Study Career Support</h5>
+                        <div class="desc">
+                           <p>Get personalized guidance on courses, universities, and visa processes for your dream study abroad destination.
+
+
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end: Feature Section -->
+
+      <!-- start: About Section -->
+      <section class="tj-about-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-6"></div>
+               <div class="col-lg-6">
+                  <div class="about-left-content">
+                     <div class="sec-heading">
+                        <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">About Northwind Consultants</span>
+                        <h2 class="sec-title text-anim">Registered Migration & Educational Consultants You Can Trust 
+
+
+</h2>
+                        <div class="desc wow fadeInUp" data-wow-delay="0.3s">
+                           <p>[Company Name] is a registered consultancy firm dedicated to guiding international students, skilled professionals and businesses through the complex pathways of education, migration and sponsorship. With a growing international presence, we have proudly helped hundreds of clients achieve their academic, career, and migration goals. Replace this placeholder copy with your own company story.</p>
+                        </div>
+                     </div>
+                     <div class="about-feature-item wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="feature-box">
+                           <div class="feature-left">
+                              <div class="check-list-one">
+                                 <ul>
+                                    <li><i class="tji-double-check"></i>Registered & Reliable</li>
+                                    <li><i class="tji-double-check"></i>Complete, Tailored Services</li>
+                                    <li><i class="tji-double-check"></i>Ethical, Transparent Advice</li>
+                                 </ul>
+                              </div>
+                              <div class="about-button">
+                                 <a href="/About/About.html" class="tj-primary-btn">
+                                    <div class="btn_inner">
+                                       <div class="btn_icon">
+                                          <span>
+                                             <i class="tji-arrow-right"></i>
+                                             <i class="tji-arrow-right"></i>
+                                          </span>
+                                       </div>
+                                       <div class="btn_text">
+                                          <span>Read More</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="feature-box">
+                           <div class="client-experience">
+                              <ul class="images-thumb">
+                                 <li><img src="images/thumb-1.png" alt="Images"></li>
+                                 <li><img src="images/thumb-2.png" alt="Images"></li>
+                                 <li><img src="images/thumb-3.png" alt="Images"></li>
+                                 <li class="plus"><i class="fa-sharp fa-solid fa-plus"></i></li>
+                              </ul>
+                              <div class="funfact-item-one">
+                                 <div class="number"><span class="odometer" data-count="3"></span>K+</div>
+                                 <span class="sub-title">Happy clients all over <br> world now.</span>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="about-bg-images">
+            <div class="about-shape-1 hover:shine">
+               <img src="images/h2-shape-1.webp" alt="Shapes">
+            </div>
+            <div class="about-shape-2 hover:shine">
+               <img src="images/h2-shape-2.webp" alt="Shapes">
+            </div>
+            <div class="about-shape-3 zoominout">
+               <img src="images/star.svg" alt="Shapes">
+            </div>
+         </div>
+      </section>
+      <!-- end: About Section -->
+
+      <!-- start: Service Section -->
+      <section class="tj-service-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading">
+                     <div class="sec-text">
+                        <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">Transformative solution</span>
+                        <h2 class="sec-title text-anim">Get our exclusive service</h2>
+                     </div>
+                     <div class="service-rating wow fadeInRight" data-wow-delay="0.1s">
+                        <div class="star-fill">
+                           <div class="star-ratings">
+                              <div class="fill-ratings" style="width: 73%">
+                                 <span>★★★★★</span>
+                              </div>
+                              <div class="empty-ratings">
+                                 <span>★★★★★</span>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="review">Customers review (<strong>4.8</strong>/5.0)</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="row">
+               <div class="col-12">
+                  <div class="service-wrapper">
+                     <div class="service-item service-stack">
+                        <div class="service-content">
+                           <div class="service-number">
+                              <span class="active">1</span>
+                              <span>/3</span>
+                           </div>
+                           <div class="service-text">
+                              <div class="service-icons">
+                                 <img src="images/service-1.svg" alt="Icons">
+                              </div>
+                              <h3 class="title">
+                                 <a href="service-details.html">University & Course <br>Selection Guidance </a>
+                              </h3>
+                              <div class="desc">
+                                 <p>We help students choose the right course and university abroad based on their academic background, career goals, and budget—ensuring the best fit for long-term success.</p>
+                              </div>
+
+                              <a href="service-details.html" class="tj-primary-btn service-btn">
+                                 <div class="btn_inner">
+                                    <div class="btn_icon">
+                                       <span>
+                                          <i class="tji-arrow-right"></i>
+                                          <i class="tji-arrow-right"></i>
+                                       </span>
+                                    </div>
+                                    <div class="btn_text">
+                                       <span>Get started</span>
+                                    </div>
+                                 </div>
+                              </a>
+                           </div>
+                        </div>
+                        <div class="service-images hover:shine">
+                           <img src="/slide1.jpg"alt="image">
+                        </div>
+                     </div>
+                     <div class="service-item service-stack">
+                        <div class="service-content">
+                           <div class="service-number">
+                              <span class="active">2</span>
+                              <span>/3</span>
+                           </div>
+                           <div class="service-text">
+                              <div class="service-icons">
+                                 <img src="images/service-2.svg" alt="Icons">
+                              </div>
+                              <h3 class="title">
+                                 <a href="service-details.html">Complete Visa <br>  Application Support</a>
+                              </h3>
+                              <div class="desc">
+                                 <p>Our experts handle every step of the student visa process—from document preparation to interview coaching—minimizing errors and maximizing approval chances.</p>
+                              </div>
+                              <a href="service-details.html" class="tj-primary-btn service-btn">
+                                 <div class="btn_inner">
+                                    <div class="btn_icon">
+                                       <span>
+                                          <i class="tji-arrow-right"></i>
+                                          <i class="tji-arrow-right"></i>
+                                       </span>
+                                    </div>
+                                    <div class="btn_text">
+                                       <span>Get started</span>
+                                    </div>
+                                 </div>
+                              </a>
+                           </div>
+                        </div>
+                        <div class="service-images hover:shine">
+                           <img src="/slide2.jpg" alt="Images">
+                        </div>
+                     </div>
+                     <div class="service-item">
+                        <div class="service-content">
+                           <div class="service-number">
+                              <span class="active">3</span>
+                              <span>/3</span>
+                           </div>
+                           <div class="service-text">
+                              <div class="service-icons">
+                                 <img src="images/service-3.svg" alt="Icons">
+                              </div>
+                              <h3 class="title">
+                                 <a href="service-details.html"> Migration Eligibility <br>Assessment & PR Pathways </a>
+                              </h3>
+                              <div class="desc">
+                                 <p>Discover your migration options with a detailed assessment of your qualifications, experience, and goals. We help you understand study-to-permanent-residency (PR) pathways across a range of destination countries.</p>
+                              </div>
+                              <a href="service-details.html" class="tj-primary-btn service-btn">
+                                 <div class="btn_inner">
+                                    <div class="btn_icon">
+                                       <span>
+                                          <i class="tji-arrow-right"></i>
+                                          <i class="tji-arrow-right"></i>
+                                       </span>
+                                    </div>
+                                    <div class="btn_text">
+                                       <span>Get started</span>
+                                    </div>
+                                 </div>
+                              </a>
+                           </div>
+                        </div>
+                        <div class="service-images hover:shine">
+                           <img src= "/slide4.jpg" alt="Images">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end: Service Section -->
+
+      <!-- start: Counter Section -->
+      <section class="tj-counter-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading text-center">
+                     <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">Registrations </span>
+                     <h2 class="sec-title text-anim"></h2>
+                  </div>
+               </div>
+            </div>
+             <div class="row">
+               <div class="agent-content-wrapper">
+            <div class="agent-form-container">
+                <div class="agent-background-image"></div>
+                <div class="agent-color-overlay"></div>
+                <div class="agent-form-content">
+                    <h1 class="agent-heading-primary">New Agent Partnership Registration</h1>
+                    <button class="agent-partner-btn">BECOME OUR PARTNER</button>
+                </div>
+            </div>
+        </div>
+            </div> 
+       
+         </div>
+      </section>
+      <!-- end: Counter Section -->
+
+      <!-- start: Skills Section -->
+      <!-- <section class="tj-skill-section" data-bg-image="assets/images/experience/experience-bg.webp">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-11 col-12">
+                  <div class="skill-wrapper">
+                     <h2 class="title text-anim">Skill and experience</h2>
+                     <div class="desc wow fadeInUp" data-wow-delay="0.1s">
+                        <p>In today's dynamic business environment, the key to success lies in strategic planning and
+                           operational</p>
+                     </div>
+                     <div class="tj-progress-bar wow fadeInUp" data-wow-delay="0.3s">
+                        <ul class="tj-progress__list style-2 mt-0">
+                           <li>
+                              <h6 class="tj-progress__title">Business consultants</h6>
+                              <div class="tj-progress">
+                                 <div class="tj-progress__bar" data-perchant="90"><span class="tj-progress__perchant">90%</span></div>
+                              </div>
+                           </li>
+                           <li>
+                              <h6 class="tj-progress__title">Client communication</h6>
+                              <div class="tj-progress">
+                                 <div class="tj-progress__bar" data-perchant="82"><span class="tj-progress__perchant">82%</span></div>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section> -->
+      <!-- end: Skills Section -->
+
+      <!-- start: Testimonial Section -->
+      <section class="tj-testimonial-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading">
+                     <div class="sec-text">
+                        <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">Testimonials</span>
+                        <h2 class="sec-title text-anim">Our Clients</h2>
+                     </div>
+                     <div class="swiper_navigations testimonial-navigation d-none d-md-inline-flex">
+                        <div class="navigation slider-prev"><i class="tji-arrow-left"></i></div>
+                        <div class="navigation slider-next"><i class="tji-arrow-right"></i></div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+          <div class="row">
+   <div class="col-12">
+      <div class="testimonial-slider-wrapper wow fadeInUp" data-wow-delay="0.3s">
+         <div class="swiper swiper-container tj-testimonial-slider">
+            <div class="swiper-wrapper">
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>Northwind Migration &amp; Education provided us with thorough market analysis and tailored strategies that streamlined our operations and significantly improved our overall efficiency. Thanks to their expert guidance, we experienced a notable increase in our bottom line and were empowered to make data-driven decisions that positively shaped our business. Their consultants were more than just advisors — they became valuable partners in our success.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-1.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Alex Carter</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>Our experience with Northwind Migration &amp; Education has been nothing short of exceptional. From day one, their team showed a deep understanding of our industry and swiftly pinpointed critical areas for improvement. Their recommendations were both innovative and practical, resulting in substantial gains in operational efficiency and helping us achieve our long-term business goals.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-2.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Jordan Lee</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>Northwind Migration &amp; Education's thorough market analysis and customized strategies helped us streamline our operations and enhance overall efficiency. We witnessed a significant boost in our bottom line and made informed, data-driven decisions that positively impacted our business. Their consultants were more than just advisors — they were integral to our success and provided exceptional value every step of the way.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-1.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Sam Rivera</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>Working with Northwind Migration &amp; Education transformed our business approach completely. Their team's expertise in analyzing market trends and implementing strategic solutions led to remarkable improvements in our workflow and productivity. The personalized attention to our specific needs was impressive, and the results speak for themselves. We've seen consistent growth since implementing their recommendations.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-2.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Taylor Brooks</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>Northwind Migration &amp; Education exceeded all our expectations with their comprehensive approach to business optimization. Their consultants quickly identified our pain points and provided actionable solutions that were easy to implement. The level of professionalism and industry knowledge they brought to the table was exceptional. We've seen tremendous improvement in our operational processes and customer satisfaction metrics.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-1.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Morgan Reed</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-slide">
+                  <div class="testimonial-item">
+                     <div class="testimonial-content">
+                        <div class="testimonial-quote">
+                           <i class="tji-right-quote"></i>
+                        </div>
+                        <div class="desc">
+                           <p>The partnership with Northwind Migration &amp; Education was a game-changer for our business. Their strategic insights and data-driven approach helped us navigate complex market challenges with confidence. The consultants took the time to understand our unique business model and delivered customized solutions that addressed our specific needs. The return on investment has been substantial, and we continue to benefit from their guidance.</p>
+                        </div>
+                     </div>
+                     <div class="tj-testimonial-author">
+                        <div class="author-images">
+                           <img src="images/h1-test-2.webp" alt="Images">
+                        </div>
+                        <div class="author-content">
+                           <div class="author-rating">
+                              <div class="star-ratings">
+                                 <div class="fill-ratings" style="width: 100%">
+                                    <span>★★★★★</span>
+                                 </div>
+                                 <div class="empty-ratings">
+                                    <span>★★★★★</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="author-text">
+                              <h4 class="author-name">Casey Quinn</h4>
+                              <span class="sub-title">Student</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="swiper_pagination testimonial-pagination"></div>
+         </div>
+      </div>
+   </div>
+</div>
+         </div>
+      </section>
+      <!-- end: Testimonial Section -->
+
+      <!-- start: Project Section -->
+      <section class="tj-project-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading text-center">
+                     <span class="sub-title wow fadeInUp" data-wow-delay="0.1s">Our projects</span>
+                     <h2 class="sec-title text-anim">Destinations </h2>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-12">
+                  <div class="project-slider-one slider-drag wow fadeInUp" data-wow-delay="0.3s">
+                     <div class="swiper project-slider swiper-container">
+                        <div class="swiper-wrapper not-hide-cursor" data-cursor="DRAG">
+                           <div class="swiper-slide">
+                              <div class="project-item">
+                                 <div class="project-image">
+                                    <a class="cursor-hide" href="project-details.html">
+                                       <img src="/destination-2.png" alt="Images">
+                                    </a>
+                                 </div>
+                                 <div class="project-content">
+                                    <div class="project-title">
+                                       <h4 class="title">
+                                          <a href="project-details.html">
+                                             Destination One
+                                             <i class="tji-arrow-right"></i>
+                                          </a>
+                                       </h4>
+                                       
+                                    </div>
+                                    <div class="tag-list">
+                                       <a href="project.html"><p>Short description of this study or migration destination.</p></a>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="project-item">
+                                 <div class="project-image">
+                                    <a class="cursor-hide" href="project-details.html">
+                                       <img src="/destination-1.png" alt="Images">
+                                    </a>
+                                 </div>
+                                 <div class="project-content">
+                                    <div class="project-title">
+                                       <h4 class="title">
+                                          <a href="project-details.html">
+                                             Destination Two
+                                             <i class="tji-arrow-right"></i>
+                                          </a>
+                                       </h4>
+                                    </div>
+                                    <div class="tag-list">
+                                       <a href="project.html">Short description of this study or migration destination.</a>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="project-item">
+                                 <div class="project-image">
+                                    <a class="cursor-hide" href="project-details.html">
+                                       <img src="/destination-3.png" alt="Images">
+                                    </a>
+                                 </div>
+                                 <div class="project-content">
+                                    <div class="project-title">
+                                       <h4 class="title">
+                                          <a href="project-details.html">
+                                           Destination Three
+                                             <i class="tji-arrow-right"></i>
+                                          </a>
+                                       </h4>
+                                    </div>
+                                    <div class="tag-list">
+                                       <a href="project.html">Short description of this study or migration destination.</a>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="project-item">
+                                 <div class="project-image">
+                                    <a class="cursor-hide" href="project-details.html">
+                                       <img src="/destination-4.png" alt="Images">
+                                    </a>
+                                 </div>
+                                 <div class="project-content">
+                                    <div class="project-title">
+                                       <h4 class="title">
+                                          <a href="project.html">
+Destination Four                                              <i class="tji-arrow-right"></i>
+                                          </a>
+                                       </h4>
+                                    </div>
+                                    <div class="tag-list">
+                                       <a href="project.html">Short description of this study or migration destination.
+</a>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end: Project Section -->
+
+      <!-- start: Blog Section -->
+      <section class="tj-blog-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="sec-heading">
+                     <div class="sec-text">
+                        <span class="sub-title wow fadeInDown" data-wow-delay="0.1s">Latest news</span>
+                        <h2 class="sec-title text-anim">Tip and tricks for success</h2>
+                     </div>
+                     <div class="blog-button d-none d-lg-inline-flex wow fadeInDown" data-wow-delay="0.3s">
+                        <a href="/blog/blog.html" class="tj-primary-btn">
+                           <div class="btn_inner">
+                              <div class="btn_icon">
+                                 <span>
+                                    <i class="tji-arrow-right"></i>
+                                    <i class="tji-arrow-right"></i>
+                                 </span>
+                              </div>
+                              <div class="btn_text">
+                                 <span>Explore more</span>
+                              </div>
+                           </div>
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="row">
+               <div class="col-12">
+                  <div class="blog-wrapper">
+                     <div class="blog-item wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="blog-images">
+                           <a href="blog-details.html">
+                              <img src="images/blog-thumb-1.webp" alt="Images">
+                           </a>
+                        </div>
+                        <div class="blog-content">
+                           <div class="blog-meta">
+                              <ul>
+                                 <li class="category"><a href="blog-grid.html">Business</a></li>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                           <h4 class="blog-title">
+                              <a href="blog-details.html">Strategies for today's top business challenges</a>
+                           </h4>
+                           <div class="desc">
+                              In today's dynamic business environment, the key to success lies in strategic planning and
+                              operational execution organisations.
+                           </div>
+                           <a class="blog-button text-btn" href="blog-details.html">
+                              Read more <i class="tji-arrow-right"></i>
+                           </a>
+                           <div class="blog-meta meta-2 mb-0">
+                              <ul>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="blog-item wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="blog-images">
+                           <a href="blog-details.html">
+                              <img src="images/blog-thumb-2.webp" alt="Images">
+                           </a>
+                        </div>
+                        <div class="blog-content">
+                           <div class="blog-meta">
+                              <ul>
+                                 <li class="category"><a href="blog-details.html">Business</a></li>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                           <h4 class="blog-title">
+                              <a href="blog-details.html">Innovative solutions for business success from now</a>
+                           </h4>
+                           <a class="blog-button text-btn" href="blog-details.html">
+                              Read more <i class="tji-arrow-right"></i>
+                           </a>
+                           <div class="blog-meta meta-2 mb-0">
+                              <ul>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="blog-item wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="blog-images hover:shine">
+                           <a href="blog-details.html">
+                              <img src="images/blog-thumb-3.webp" alt="Images">
+                           </a>
+                        </div>
+                        <div class="blog-content">
+                           <div class="blog-meta">
+                              <ul>
+                                 <li class="category"><a href="blog-details.html">Innovations</a></li>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                           <h4 class="blog-title">
+                              <a href="blog-details.html">Harnessing digital transformation a roadmap for businesses</a>
+                           </h4>
+                           <a class="blog-button text-btn" href="blog-details.html">
+                              Read more <i class="tji-arrow-right"></i>
+                           </a>
+                           <div class="blog-meta meta-2 mb-0">
+                              <ul>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="blog-item wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="blog-images hover:shine">
+                           <a href="blog-details.html">
+                              <img src="images/blog-thumb-4.webp" alt="Images">
+                           </a>
+                        </div>
+                        <div class="blog-content">
+                           <div class="blog-meta">
+                              <ul>
+                                 <li class="category"><a href="blog-details.html">Management</a></li>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                           <h4 class="blog-title">
+                              <a href="blog-details.html">Mastering change management kye lessons for businesses</a>
+                           </h4>
+                           <a class="blog-button text-btn" href="blog-details.html">
+                              Read more <i class="tji-arrow-right"></i>
+                           </a>
+                           <div class="blog-meta meta-2 mb-0">
+                              <ul>
+                                 <li>June 30, 2024</li>
+                                 <li>02 Comments</li>
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="blog-button d-lg-none text-center wow fadeInUp" data-wow-delay="0.9s">
+                     <a href="blog.html" class="tj-primary-btn">
+                        <div class="btn_inner">
+                           <div class="btn_icon">
+                              <span>
+                                 <i class="tji-arrow-right"></i>
+                                 <i class="tji-arrow-right"></i>
+                              </span>
+                           </div>
+                           <div class="btn_text">
+                              <span>Explore more</span>
+                           </div>
+                        </div>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end: Blog Section -->
+   <!-- <div class="agent-container">
+        <div class="agent-wave-top"></div>
+        
+        <div class="agent-content-wrapper">
+            <div class="agent-form-container">
+                <div class="agent-background-image"></div>
+                <div class="agent-color-overlay"></div>
+                <div class="agent-form-content">
+                    <h1 class="agent-heading-primary">New Agent Partnership Registration</h1>
+                    <button class="agent-partner-btn">BECOME OUR PARTNER</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="agent-wave-bottom"></div>
+    </div> -->
+      <!-- start: Brand Section -->
+      <section class="tj-brand-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="tj-brand-slider">
+                     <div class="swiper brand-slider-1 swiper-container">
+                        <div class="swiper-wrapper brand_wrapper">
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 99.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 109.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 108.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 107.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 106.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 105.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="logo/Group 104.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 103.png" alt="Brand">
+                              </div>
+                           </div>
+                           <div class="swiper-slide">
+                              <div class="brand-logo">
+                                 <img src="/logo/Group 102.png" alt="Brand">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+   
+      <!-- end: Brand Section -->
+   </main>
+<!-- WhatsApp Button HTML -->
+<a href="#" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="whatsapp-icon">
+        <!-- WhatsApp icon from Font Awesome -->
+        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" fill="currentColor"/>
+    </svg>
+</a>
+<div class="line line-red"></div>
+<div class="line line-blue"></div>
+
+   <!-- start: Footer Area -->
+   <footer class="tj-footer-area">
+      <div class="footer-top-area fix">
+         <div class="container">
+            <div class="row rg-50 line">
+               <div class="col-xl-4 col-lg-3 col-md-6 col-sm-6">
+                  <div class="footer-widget footer1-col-1 footer-contact-infos">
+                     <div class="footer-title">
+                        <h4 class="title">Our offices</h4>
+                     </div>
+                     <div class="infos-item">
+                        <span>Headquarters</span>
+                        <p>123 Example Street, Suite 100, Your City, ST 00000</p>
+                        <a href="tel:+15550100199">+1 (555) 010-0199</a>
+                     </div>
+                     <!-- <div class="infos-item">
+                        <span>Regional Office</span>
+                        <p>456 Sample Avenue, Second City, ST 00000</p>
+                     </div> -->
+                  </div>
+               </div>
+               <div class="col-xl-2 col-lg-2 col-md-6 col-sm-6">
+                  <div class="footer-widget footer1-col-2 widget_nav_menu">
+                     <div class="footer-title">
+                        <h4 class="title">Resourses</h4>
+                     </div>
+                     <div class="widget-menu">
+                        <ul>
+                           <li><a href="/contact/contact.html">Contact us</a></li>
+                           <li><a href="/contact/contact.html">Privacy policy</a></li>
+                           <li><a href="/About/About.html">Recognitions</a></li>
+                           <li><a href="careers.html">Careers <span>New</span></a></li>
+                           <li><a href="/blog/blog.html">Blog</a></li>
+                           <li><a href="/index.html">Feedback</a></li>
+                        </ul>  
+                     </div>
+                  </div>
+               </div>
+               <div class="col-xl-2 col-lg-3 col-md-6 col-sm-6">
+                  <div class="footer-widget footer1-col-3 widget_nav_menu">
+                     <div class="footer-title">
+                        <h4 class="title">Services</h4>
+                     </div>
+                     <div class="widget-menu">
+                        <ul>
+                           <li><a href="service-details.html">Strategic planning</a></li>
+                           <li><a href="service-details.html">Market research</a></li>
+                           <li><a href="service-details.html">Business process</a></li>
+                           <li><a href="service-details.html">Financial management</a></li>
+                           <li><a href="service-details.html">Change management</a></li>
+                           <li><a href="service-details.html">IT consulting</a></li>
+                           <li><a href="service-details.html">Leadership </a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
+                  <div class="footer-widget footer1-col-4 footer-newsletter-form">
+                     <div class="newsletter-title">
+                        <h3 class="title">Subscribe to our newsletter</h3>
+                     </div>
+                     <div class="newsletter-form">
+                        <form>
+                           <div class="form-input">
+                              <input type="email" id="email" name="email" placeholder="Enter email" required="">
+                              <button class="tj-footer-input-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="footer-copyright-area">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="copyright-content-area">
+                     <div class="copyright-text">
+                        <p>© 2025 <a href="#" target="_blank"> Northwind Consultants </a> All right reserved.</p>
+                     </div>
+                     <div class="copyright-socails">
+                        <ul>
+                           <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                           <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                           <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                           <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                     </div>
+                     <div class="copyright-menu">
+                        <ul>
+                           <li><a href="contact.html">Policy & privacy</a></li>
+                           <li><a href="contact.html">Terms & conditions</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!-- end: Footer Area -->
+
+   <!-- start: back to top -->
+   <div class="back-to-top-wrapper">
+      <button id="back_to_top" type="button" class="back-to-top-btn">
+         <i class="tji-arrow-up"></i>
+         <span>GOTOP</span>
+      </button>
+   </div>
+   <!-- end: back to top -->
+   <!-- JS here -->
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+
+   <script src="js/gsap.min.js"></script>
+   <script src="js/gsap-scroll-to-plugin.min.js"></script>
+   <script src="js/gsap-scroll-trigger.min.js"></script>
+   <script src="js/gsap-split-text.min.js"></script>
+   <script src="js/lenis.min.js"></script>
+   
+   <script src="js/appear.min.js"></script>
+   <script src="js/wow.min.js"></script>
+   <script src="js/odometer.min.js"></script>
+   <script src="js/jquery-knob.js"></script>
+   <script src="js/swiper.min.js"></script>
+   <script src="js/nice-select.js"></script>
+   <script src="js/venobox.min.js"></script>
+   <script src="js/meanmenu.js"></script>
+   <script src="js/main.js"></script>
+   <script>
+      // <!-- Optional JavaScript for enhanced functionality -->
+    document.addEventListener('DOMContentLoaded', function() {
+        const whatsappBtn = document.querySelector('.whatsapp-btn');
+        
+        // Optional: Hide the button when scrolling down, show when scrolling up
+        let lastScrollTop = 0;
+        
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            // Uncomment this code if you want the button to hide when scrolling down
+            /*
+            if (scrollTop > lastScrollTop && scrollTop > 300) {
+                // Scrolling down and not at the top
+                whatsappBtn.style.bottom = '-70px';
+            } else {
+                // Scrolling up or at the top
+                whatsappBtn.style.bottom = '20px';
+            }
+            */
+            
+            lastScrollTop = scrollTop;
+        });
+    });
+   </script>
+
+
+</body></html>

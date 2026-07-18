@@ -1,0 +1,4 @@
+.agent-tmp/
+.DS_Store
+._*
+.env
